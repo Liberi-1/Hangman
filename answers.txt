@@ -1,0 +1,69 @@
+Python Keywords:while
+Python Keywords:return
+Python Keywords:import
+Python Keywords:def
+Python Keywords:class
+Python Keywords:lambda
+
+Data Structures:dictionary
+Data Structures:linked list
+Data Structures:binary tree
+Data Structures:stack
+Data Structures:queue
+Data Structures:hash table
+
+Computer Parts:keyboard
+Computer Parts:graphics card
+Computer Parts:motherboard
+Computer Parts:hard drive
+Computer Parts:power supply
+Computer Parts:sound card
+
+Programming Terms:variable
+Programming Terms:function
+Programming Terms:loop
+Programming Terms:conditional
+Programming Terms:algorithm
+Programming Terms:debugging
+
+Operating Systems:linux
+Operating Systems:windows
+Operating Systems:macos
+Operating Systems:ubuntu
+Operating Systems:android
+Operating Systems:ios
+
+Network Terms:router
+Network Terms:firewall
+Network Terms:protocol
+Network Terms:bandwidth
+Network Terms:server
+Network Terms:client
+
+Fruit:apple
+Fruit:banana
+Fruit:kiwi
+Fruit:strawberry
+Fruit:orange
+Fruit:grape
+
+Animals:elephant
+Animals:penguin
+Animals:dolphin
+Animals:giraffe
+Animals:leopard
+Animals:tortoise
+
+Countries:japan
+Countries:brazil
+Countries:canada
+Countries:germany
+Countries:australia
+Countries:egypt
+
+Colors:orange
+Colors:purple
+Colors:magenta
+Colors:yellow
+Colors:indigo
+Colors:crimson
