@@ -39,31 +39,3 @@ Network Terms:protocol
 Network Terms:bandwidth
 Network Terms:server
 Network Terms:client
-
-Fruit:apple
-Fruit:banana
-Fruit:kiwi
-Fruit:strawberry
-Fruit:orange
-Fruit:grape
-
-Animals:elephant
-Animals:penguin
-Animals:dolphin
-Animals:giraffe
-Animals:leopard
-Animals:tortoise
-
-Countries:japan
-Countries:brazil
-Countries:canada
-Countries:germany
-Countries:australia
-Countries:egypt
-
-Colors:orange
-Colors:purple
-Colors:magenta
-Colors:yellow
-Colors:indigo
-Colors:crimson
